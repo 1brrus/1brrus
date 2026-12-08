@@ -31,7 +31,7 @@ My name is **ibrrus**. I am an aspiring mobile developer.
 
 ### Tools
 
-![VSCode](https://img.shields.io/badge/VS_Code-1a1a1a?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VSCode](https://img.shields.io/badge/Zed-1a1a1a?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-1a1a1a?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-1a1a1a?style=for-the-badge&logo=github&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-1a1a1a?style=for-the-badge&logo=apple&logoColor=white)
